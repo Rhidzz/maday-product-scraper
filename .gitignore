@@ -1,0 +1,13 @@
+# Google service account credentials - never commit these
+key.json
+*.json
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
